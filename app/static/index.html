@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>JD Resume Agent</title>
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <div class="tech-meteor-field" aria-hidden="true">
+        <span class="tech-meteor tech-meteor-1">Python</span>
+        <span class="tech-meteor tech-meteor-2">FastAPI</span>
+        <span class="tech-meteor tech-meteor-3">Pydantic</span>
+        <span class="tech-meteor tech-meteor-4">MySQL</span>
+        <span class="tech-meteor tech-meteor-5">Docker</span>
+        <span class="tech-meteor tech-meteor-6">React</span>
+        <span class="tech-meteor tech-meteor-7">TypeScript</span>
+        <span class="tech-meteor tech-meteor-8">Prompting</span>
+        <span class="tech-meteor tech-meteor-9">RAG</span>
+        <span class="tech-meteor tech-meteor-10">Vector Search</span>
+        <span class="tech-meteor tech-meteor-11">Agent Workflow</span>
+        <span class="tech-meteor tech-meteor-12">JSON Schema</span>
+        <span class="tech-meteor tech-meteor-13">REST API</span>
+        <span class="tech-meteor tech-meteor-14">TypeScript</span>
+        <span class="tech-meteor tech-meteor-15">Embeddings</span>
+        <span class="tech-meteor tech-meteor-16">OpenAI SDK</span>
+        <span class="tech-meteor tech-meteor-17">Redis</span>
+        <span class="tech-meteor tech-meteor-18">Evaluation</span>
+        <span class="tech-meteor tech-meteor-19">LangChain</span>
+        <span class="tech-meteor tech-meteor-20">LangGraph</span>
+        <span class="tech-meteor tech-meteor-21">PostgreSQL</span>
+        <span class="tech-meteor tech-meteor-22">Kubernetes</span>
+        <span class="tech-meteor tech-meteor-23">Nginx</span>
+        <span class="tech-meteor tech-meteor-24">Pytest</span>
+        <span class="tech-meteor tech-meteor-25">CI/CD</span>
+        <span class="tech-meteor tech-meteor-26">Transformers</span>
+        <span class="tech-meteor tech-meteor-27">LoRA</span>
+        <span class="tech-meteor tech-meteor-28">Monitoring</span>
+      </div>
+      <header class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">JD Resume Agent</p>
+          <h1>JD-driven Resume Optimization Workspace</h1>
+          <p class="subtitle">
+            Paste a target JD, the current resume, and the full experience library to prepare an optimized resume draft.
+          </p>
+          <div class="hero-badges">
+            <span class="hero-chip">LLM Workflow</span>
+            <span class="hero-chip">Truthfulness Guard</span>
+            <span class="hero-chip">Resume Rewriter</span>
+          </div>
+        </div>
+        <div class="hero-showcase">
+          <div class="hero-orbit" aria-hidden="true">
+            <div class="planet-core">
+              <span class="planet-title">Agent Core</span>
+              <span class="planet-subtitle">Profile · JD · Rewrite</span>
+            </div>
+            <div class="orbit orbit-lg">
+              <span class="orbit-node brand-openai">
+                <span class="logo-mark">
+                  <img class="logo-image logo-image-cover" src="/logo/openai-2.svg" alt="OpenAI logo" />
+                </span>
+              </span>
+              <span class="orbit-node brand-google">
+                <span class="logo-mark">
+                  <img class="logo-image" src="/logo/deepseek.svg" alt="DeepSeek logo" />
+                </span>
+              </span>
+              <span class="orbit-node brand-meta">
+                <span class="logo-mark">
+                  <img class="logo-image logo-image-cover" src="/logo/meta-3.svg" alt="Meta logo" />
+                </span>
+              </span>
+            </div>
+            <div class="orbit orbit-md">
+              <span class="orbit-node brand-anthropic">
+                <span class="logo-mark">
+                  <img class="logo-image" src="/logo/baidu.svg" alt="Baidu logo" />
+                </span>
+              </span>
+              <span class="orbit-node brand-tencent">
+                <span class="logo-mark">
+                  <img class="logo-image" src="/logo/tencent-logo.svg" alt="Tencent logo" />
+                </span>
+              </span>
+              <span class="orbit-node brand-bytedance">
+                <span class="logo-mark">
+                  <img class="logo-image" src="/logo/bytedance@logotyp.us.svg" alt="ByteDance logo" />
+                </span>
+              </span>
+            </div>
+            <div class="orbit orbit-sm">
+              <span class="orbit-node brand-microsoft">
+                <span class="logo-mark">
+                  <img class="logo-image" src="/logo/microsoft-5.svg" alt="Microsoft logo" />
+                </span>
+              </span>
+            </div>
+          </div>
+          <div class="hero-status">
+            <div class="status-card">
+              <span class="status-label">Backend Route</span>
+              <span class="status-value">POST /optimize_resume</span>
+            </div>
+            <div class="status-card">
+              <span class="status-label">Current Stage</span>
+              <span class="status-value">Step 6: Interaction Polish</span>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <main class="workspace">
+        <section class="panel panel-input">
+          <div class="panel-header">
+            <h2>Input</h2>
+            <p>Fill in the JD, current resume, and experience library, then submit directly to the backend route.</p>
+          </div>
+
+          <div class="section-intro">
+            <div class="intro-chip">Required</div>
+            <p>
+              Keep the three long-form inputs separate. This workspace is designed for copy-paste editing, not inline text embedding.
+            </p>
+          </div>
+
+          <form class="input-form" id="resume-form">
+            <div class="field-card">
+              <div class="field-meta">
+                <label class="field-label" for="job_description">job_description</label>
+                <p class="field-help">Paste the target JD text, or paste a JD page URL and let the backend read it automatically.</p>
+              </div>
+              <div class="field-input-shell">
+                <textarea
+                  id="job_description"
+                  name="job_description"
+                  rows="10"
+                  placeholder="Paste the target job description or a JD URL..."
+                ></textarea>
+              </div>
+            </div>
+
+            <div class="field-card">
+              <div class="field-meta">
+                <label class="field-label" for="current_resume">current_resume</label>
+                <p class="field-help">Paste the resume text currently being used, or upload a PDF resume below.</p>
+              </div>
+              <div class="field-input-shell">
+                <textarea
+                  id="current_resume"
+                  name="current_resume"
+                  rows="10"
+                  placeholder="Paste the current resume..."
+                ></textarea>
+                <div class="file-upload-row">
+                  <label class="file-upload-label" for="current_resume_pdf">Upload PDF resume</label>
+                  <input
+                    id="current_resume_pdf"
+                    name="current_resume_pdf"
+                    type="file"
+                    accept="application/pdf,.pdf"
+                  />
+                </div>
+              </div>
+            </div>
+
+            <div class="field-card field-card-lg">
+              <div class="field-meta">
+                <label class="field-label" for="experience_materials_raw">experience_materials_raw</label>
+                <p class="field-help">Paste the full experience library, or upload a .docx Word document.</p>
+              </div>
+              <div class="field-input-shell">
+                <textarea
+                  id="experience_materials_raw"
+                  name="experience_materials_raw"
+                  rows="12"
+                  placeholder="Paste the full experience library..."
+                ></textarea>
+                <div class="file-upload-row">
+                  <label class="file-upload-label" for="experience_materials_docx">Upload Word experience library</label>
+                  <input
+                    id="experience_materials_docx"
+                    name="experience_materials_docx"
+                    type="file"
+                    accept="application/vnd.openxmlformats-officedocument.wordprocessingml.document,.docx"
+                  />
+                </div>
+              </div>
+            </div>
+
+            <div class="config-grid">
+              <div class="field-inline">
+                <label class="field-label" for="target_language">target_language</label>
+                <input
+                  id="target_language"
+                  name="target_language"
+                  type="text"
+                  value="zh"
+                />
+              </div>
+
+              <div class="field-inline">
+                <label class="field-label" for="resume_style">resume_style</label>
+                <select id="resume_style" name="resume_style">
+                  <option value="conservative">conservative</option>
+                  <option value="balanced" selected>balanced</option>
+                  <option value="aggressive">aggressive</option>
+                </select>
+              </div>
+
+              <div class="field-inline">
+                <label class="field-label" for="output_format">output_format</label>
+                <select id="output_format" name="output_format">
+                  <option value="markdown" selected>markdown</option>
+                  <option value="plain_text">plain_text</option>
+                </select>
+              </div>
+            </div>
+          </form>
+
+          <div class="action-row">
+            <div class="action-buttons">
+              <button class="secondary-button" id="fill-sample-button" type="button">Fill Sample</button>
+              <button class="secondary-button" id="clear-form-button" type="button">Clear</button>
+              <button class="primary-button" id="optimize-button" type="submit" form="resume-form">Optimize Resume</button>
+            </div>
+            <span class="hint-text" id="request-status">Ready to submit. The backend response will be rendered on the right.</span>
+          </div>
+          <div class="error-banner" id="error-banner" hidden></div>
+        </section>
+
+        <section class="panel panel-output">
+          <div class="panel-header">
+            <h2>Output</h2>
+            <p>The core response is rendered immediately, with export shortcuts for the optimized resume and full JSON.</p>
+          </div>
+
+          <div class="result-grid">
+            <article class="result-card result-card-main">
+              <div class="result-heading">
+                <h3>optimized_resume</h3>
+                <div class="result-actions">
+                  <span class="result-tag">primary output</span>
+                  <button class="secondary-button" id="copy-resume-button" type="button">Copy</button>
+                  <button class="secondary-button" id="download-resume-button" type="button">Download .md</button>
+                  <button class="secondary-button" id="export-json-button" type="button">Export JSON</button>
+                </div>
+              </div>
+              <div class="resume-preview empty-state" id="optimized-resume-output">The optimized resume will appear here.</div>
+            </article>
+
+            <article class="result-card">
+              <div class="result-heading">
+                <h3>change_log</h3>
+                <span class="result-tag">audit trail</span>
+              </div>
+              <div class="result-list" id="change-log-output">
+                <p class="empty-state">The rewrite log will appear here.</p>
+              </div>
+            </article>
+
+            <article class="result-card">
+              <div class="result-heading">
+                <h3>follow_up_questions</h3>
+                <span class="result-tag">needs review</span>
+              </div>
+              <div class="result-list" id="follow-up-output">
+                <p class="empty-state">Questions that require user confirmation will appear here.</p>
+              </div>
+            </article>
+          </div>
+
+          <div class="debug-panel">
+            <h3>Debug Analysis</h3>
+            <p class="debug-intro">Expand each panel to inspect the raw analysis object, copy it, or quickly scan a small summary.</p>
+            <details class="debug-block">
+              <summary>
+                <span>structured_profile</span>
+                <span class="debug-summary-meta" id="structured-profile-meta">No data yet</span>
+              </summary>
+              <div class="debug-actions">
+                <button class="secondary-button debug-copy-button" id="copy-structured-profile-button" type="button">Copy JSON</button>
+              </div>
+              <pre class="debug-pre" id="structured-profile-output">{}</pre>
+            </details>
+            <details class="debug-block">
+              <summary>
+                <span>jd_analysis</span>
+                <span class="debug-summary-meta" id="jd-analysis-meta">No data yet</span>
+              </summary>
+              <div class="debug-actions">
+                <button class="secondary-button debug-copy-button" id="copy-jd-analysis-button" type="button">Copy JSON</button>
+              </div>
+              <pre class="debug-pre" id="jd-analysis-output">{}</pre>
+            </details>
+            <details class="debug-block">
+              <summary>
+                <span>match_analysis</span>
+                <span class="debug-summary-meta" id="match-analysis-meta">No data yet</span>
+              </summary>
+              <div class="debug-actions">
+                <button class="secondary-button debug-copy-button" id="copy-match-analysis-button" type="button">Copy JSON</button>
+              </div>
+              <pre class="debug-pre" id="match-analysis-output">{}</pre>
+            </details>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="/static/app.js"></script>
+  </body>
+</html>

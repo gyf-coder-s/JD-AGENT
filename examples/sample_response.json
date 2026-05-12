@@ -1,0 +1,183 @@
+{
+  "structured_profile": {
+    "education": [
+      {
+        "school": "某大学",
+        "major": "计算机科学与技术",
+        "degree": "本科",
+        "start_date": "2021.09",
+        "end_date": "2025.06"
+      }
+    ],
+    "skills": [
+      "Python",
+      "FastAPI",
+      "MySQL",
+      "Git",
+      "Linux 基础",
+      "Docker 基础",
+      "Prompt 工程",
+      "RAG",
+      "JSON 数据处理"
+    ],
+    "project_experience": [
+      {
+        "name": "简历优化 Agent 后端",
+        "description": "基于 FastAPI 搭建 JD 驱动简历优化后端服务，设计多模块链路与统一错误处理"
+      },
+      {
+        "name": "校园知识库问答系统",
+        "description": "面向校内通知和课程问答的 RAG 项目，负责数据清洗、检索链路接入和接口封装"
+      }
+    ],
+    "research_experience": [
+      {
+        "name": "面向教育场景的问答系统研究",
+        "description": "参与导师课题，负责数据预处理、实验结果整理和部分接口封装"
+      }
+    ],
+    "internship_experience": [
+      {
+        "company": "某科技公司",
+        "title": "后端开发实习生",
+        "description": "参与内部数据平台接口开发与线上日志问题排查"
+      }
+    ],
+    "awards": [
+      {
+        "name": "全国大学生服务外包创新创业大赛 校级一等奖"
+      },
+      {
+        "name": "优秀学生奖学金"
+      }
+    ],
+    "social_experience": [
+      {
+        "role": "计算机学院学生会技术部部长",
+        "description": "负责活动报名系统维护和新成员培训"
+      }
+    ],
+    "evidence_map": [
+      {
+        "field_path": "project_experience[0].name",
+        "extracted_value": "简历优化 Agent 后端",
+        "source_text": "简历优化 Agent 后端",
+        "confidence": 0.98
+      }
+    ],
+    "uncertain_information": []
+  },
+  "jd_analysis": {
+    "target_role": "后端开发工程师（AI 应用方向）",
+    "seniority": "校招/初级",
+    "core_responsibilities": [
+      "开发和维护 Python/FastAPI 后端接口",
+      "参与大模型应用相关接口编排和结果处理",
+      "进行错误处理和稳定性建设"
+    ],
+    "required_skills": [
+      "Python",
+      "FastAPI",
+      "JSON 数据处理"
+    ],
+    "preferred_skills": [
+      "RAG",
+      "Agent",
+      "Docker"
+    ],
+    "keywords": [
+      "backend",
+      "api",
+      "python",
+      "fastapi",
+      "rag"
+    ],
+    "hidden_expectations": [
+      "主动推进问题解决",
+      "良好的沟通协作能力"
+    ]
+  },
+  "resume_analysis": {
+    "profile_summary": "具备 Python 与 FastAPI 基础的后端方向候选人",
+    "skills": [
+      "Python",
+      "FastAPI",
+      "MySQL",
+      "Git"
+    ],
+    "projects": [
+      {
+        "name": "简历优化 Agent 后端"
+      }
+    ],
+    "research": [],
+    "work_experience": [
+      {
+        "company": "某科技公司"
+      }
+    ],
+    "education": [
+      {
+        "school": "某大学"
+      }
+    ],
+    "awards": [],
+    "achievements": [],
+    "uncertain_information": []
+  },
+  "match_analysis": {
+    "matched_points": [
+      "已有 Python/FastAPI 后端项目经历",
+      "已有后端实习经历"
+    ],
+    "weak_points": [
+      "当前简历未突出 AI 应用方向相关内容",
+      "当前简历未体现奖项和社会经历"
+    ],
+    "material_can_add": [
+      "RAG 项目经历",
+      "科研课题经历",
+      "奖项与竞赛",
+      "学生会技术部部长经历",
+      "Docker 部署练习"
+    ],
+    "missing_information": [
+      "缺少明确的生产级云服务部署证据"
+    ],
+    "risk_points": [
+      "不能把 Docker 练习夸大为大型线上部署经验"
+    ],
+    "keyword_coverage": {
+      "required_skills": {
+        "covered": [
+          "Python",
+          "FastAPI"
+        ],
+        "missing": [
+          "JSON 数据处理"
+        ]
+      }
+    },
+    "optimization_strategy": {
+      "focus": "突出后端 API、RAG、错误处理与结构化能力",
+      "add": [
+        "科研",
+        "奖项",
+        "社会经历"
+      ]
+    }
+  },
+  "optimized_resume": "# 张三\n\n## 教育背景\n- 某大学，计算机科学与技术，本科，2021.09 - 2025.06\n\n## 技能\n- Python、FastAPI、MySQL、Git、Linux 基础、Docker 基础\n- 了解 Prompt 工程、RAG、JSON 数据处理\n\n## 项目经历\n### 简历优化 Agent 后端\n- 基于 FastAPI 与 Pydantic 搭建 JD 驱动简历优化后端服务，完成输入校验、JSON 输出解析与统一错误处理。\n- 设计 MaterialStructurer、JDAnalyzer、MatchAnalyzer、ResumeRewriter、TruthfulnessGuard 等模块，强调结构稳定性与真实性约束。\n\n### 校园知识库问答系统\n- 参与面向校内通知和课程问答的 RAG 项目，负责数据清洗、检索链路接入和接口封装。\n\n## 科研经历\n- 参与《面向教育场景的问答系统研究》课题，负责数据预处理、实验结果整理和部分接口封装。\n\n## 实习经历\n- 某科技公司 后端开发实习生，参与内部数据平台接口开发与线上日志问题排查。\n\n## 奖项与经历\n- 全国大学生服务外包创新创业大赛 校级一等奖\n- 2023-2024 学年优秀学生奖学金\n- 计算机学院学生会技术部部长，负责活动报名系统维护和新成员培训",
+  "change_log": [
+    {
+      "before": "只写了一个后端项目和一段实习",
+      "after": "补充 RAG 项目、科研经历、奖项和社会经历",
+      "reason": "这些内容与 JD 的 AI 应用、科研和综合能力要求更相关",
+      "evidence": "来源于完整经历素材库",
+      "risk_level": "low"
+    }
+  ],
+  "follow_up_questions": [
+    "你是否有更明确的 Docker 部署结果或线上部署场景可以补充？"
+  ]
+}
